@@ -10,13 +10,9 @@
 
 ### Installation
 
-Run in the repository directory.
-
 ```
-go install .
+go install github.com/dannyexmakina/fiisa-fetch@latest
 ```
-
-- Place fiisa-core in the same parent directory
 
 ### Usage
 
@@ -177,13 +173,9 @@ steps:
 
 ### インストール
 
-リポジトリのディレクトリで実行する。
-
 ```
-go install .
+go install github.com/dannyexmakina/fiisa-fetch@latest
 ```
-
-- fiisa-core を同じ親ディレクトリに配置する
 
 ### Usage
 

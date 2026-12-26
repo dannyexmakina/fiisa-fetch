@@ -1,9 +1,9 @@
-module fiisa-fetch
+module github.com/dannyexmakina/fiisa-fetch
 
 go 1.26.0
 
 require (
-	github.com/dannyexmakina/fiisa-core v0.0.0
+	github.com/dannyexmakina/fiisa-core v0.1.0
 	github.com/spf13/cobra v1.10.2
 	go.yaml.in/yaml/v4 v4.0.0
 )
@@ -16,5 +16,3 @@ require (
 	github.com/x448/float16 v0.8.4 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
-
-replace github.com/dannyexmakina/fiisa-core => ../fiisa-core
