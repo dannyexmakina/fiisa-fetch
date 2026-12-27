@@ -10,6 +10,32 @@
 
 ### Installation
 
+#### Homebrew (macOS / Linux)
+
+```
+brew tap dannyexmakina/tap
+brew install fiisa-fetch
+```
+
+#### Binary (Linux, etc.)
+
+```
+curl -LO https://github.com/dannyexmakina/fiisa-fetch/releases/download/v0.1.0/fiisa-fetch_0.1.0_linux_amd64.tar.gz
+tar xzf fiisa-fetch_0.1.0_linux_amd64.tar.gz
+install -m 0755 fiisa-fetch ~/.local/bin/
+```
+
+For `arm64` or other platforms, see the Releases page.
+
+#### Binary (Windows / PowerShell)
+
+```
+Invoke-WebRequest -Uri "https://github.com/dannyexmakina/fiisa-fetch/releases/download/v0.1.0/fiisa-fetch_0.1.0_windows_amd64.zip" -OutFile fiisa-fetch.zip
+Expand-Archive fiisa-fetch.zip -DestinationPath $env:USERPROFILE\bin
+```
+
+#### Go
+
 ```
 go install github.com/dannyexmakina/fiisa-fetch@latest
 ```
@@ -172,6 +198,32 @@ steps:
 `fiisa-fetch` は、URL のファイルを取得する fiisa のサブコマンド。
 
 ### インストール
+
+#### Homebrew (macOS / Linux)
+
+```
+brew tap dannyexmakina/tap
+brew install fiisa-fetch
+```
+
+#### バイナリ (Linux など)
+
+```
+curl -LO https://github.com/dannyexmakina/fiisa-fetch/releases/download/v0.1.0/fiisa-fetch_0.1.0_linux_amd64.tar.gz
+tar xzf fiisa-fetch_0.1.0_linux_amd64.tar.gz
+install -m 0755 fiisa-fetch ~/.local/bin/
+```
+
+`arm64` やその他のプラットフォームは Releases ページを参照。
+
+#### バイナリ (Windows / PowerShell)
+
+```
+Invoke-WebRequest -Uri "https://github.com/dannyexmakina/fiisa-fetch/releases/download/v0.1.0/fiisa-fetch_0.1.0_windows_amd64.zip" -OutFile fiisa-fetch.zip
+Expand-Archive fiisa-fetch.zip -DestinationPath $env:USERPROFILE\bin
+```
+
+#### Go
 
 ```
 go install github.com/dannyexmakina/fiisa-fetch@latest
