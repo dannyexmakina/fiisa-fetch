@@ -46,8 +46,6 @@ go install github.com/dannyexmakina/fiisa-fetch@latest
 fiisa-fetch run [<step>...]
 ```
 
-- With fiisa-dev, `fiisa fetch run [<step>...]` is also available
-
 - Executes only the steps with `subcommand: fetch` in the definition file, in the order of description
   - When `<step>` is specified, executes only the specified steps
   - `prerun` is executed
@@ -234,8 +232,6 @@ go install github.com/dannyexmakina/fiisa-fetch@latest
 ```
 fiisa-fetch run [<step>...]
 ```
-
-- fiisa-dev を使用する場合は `fiisa fetch run [<step>...]` でも実行可能
 
 - 定義ファイルの `subcommand: fetch` のステップのみを記述順に実行する
   - `<step>` 指定時は、指定したステップのみを実行する
